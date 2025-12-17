@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    var hocsinhs = [
+        {
+            id : 1,
+            hoten : "Truong",
+            quequan : "HaNoi"
+        },
+        {
+            id : 2,
+            hoten : "Tuan",
+            quequan : "NinhBinh"
+        },
+        {
+            id : 3,
+            hoten : "Huu",
+            quequan : "HaiPhong"
+        }
+    ]
+    var hocsinhmoi = hocsinhs.map(function (hocsinh) {
+        if (hocsinh.id == 1) {
+            hocsinh.name = "Pyhton";
+        }
+        return hocsinh;
+    });
+    console.log(hocsinhmoi);
+</script>
+
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Chèn dấu - vào số chẵn</title>
+</head>
+<body>
+
+<h1>Thêm Gạch</h1>
+
+<input type="text" id="DaySo" placeholder="Nhập Dãy Số"/>
+<button onclick="ThemDau()">Thêm Dấu -</button>
+
+<p id="resuls"></p>
+
+<script>
+    function ThemDau() {
+        let str = document.getElementById("DaySo").value;
+
+        if (str.length === 0) {
+            document.getElementById("resuls").innerHTML = "";
+            return;
+        }
+
+        let result = str[0];
+
+        for (let i = 1; i < str.length; i++) {
+            if (str[i] % 2 === 0 && str[i - 1] % 2 === 0) {
+                result = result.concat("-", str[i]);
+            } else {
+                result = result.concat(str[i]);
+            }
+        }
+
+        document.getElementById("resuls").innerHTML = result;
+    }
+</script>
+
+</body>
+</html>
